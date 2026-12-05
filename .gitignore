@@ -1,0 +1,28 @@
+# Hidden folders: environment, caches and local configuration
+.*/
+!.github/
+
+# Environment and caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Participant data and outputs that contain verbatim quotes or session
+# identifiers. The corpus data use agreement does not allow redistributing
+# them.
+data/
+splits/
+experiments/
+*.xlsx
+
+# Course delivery material (includes interview fragments)
+presentation/
+presentation_overleaf.zip
+deliverables/

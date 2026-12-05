@@ -1,0 +1,13 @@
+system,instrument,item_mae
+Training mean,phq9,0.7987794612794613
+deepseek-v4.1-flash:cloud,phq9,0.7115109427609427
+glm-5.3:cloud,phq9,0.6600799663299662
+mistral-large-4:cloud,phq9,0.7108796296296297
+kimi-k3.1-pro:cloud,phq9,0.685858585858586
+nemotron-3-ultra:cloud,phq9,0.7245580808080808
+Training mean,gad7,0.7808441558441559
+deepseek-v4.1-flash:cloud,gad7,0.7607954545454545
+glm-5.3:cloud,gad7,0.7278138528138529
+mistral-large-4:cloud,gad7,0.7874188311688312
+kimi-k3.1-pro:cloud,gad7,0.7511634199134198
+nemotron-3-ultra:cloud,gad7,0.7029761904761904
